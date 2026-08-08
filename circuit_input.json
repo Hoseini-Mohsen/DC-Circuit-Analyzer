@@ -1,0 +1,20 @@
+{
+    "source_type" : "CurrentSource",
+    "source_value": 12,
+    "connections": {
+        "type": "Series",
+        "components": [
+            {"type": "Resistor", "value": 100, "name": "R1"},
+            {
+                "type": "Parallel",
+                "components":[
+                    {"type": "Resistor", "value": 20, "name": "R2"},
+                    {"type": "Resistor", "value": 12, "name": "R3"},
+                    {"type": "Resistor", "value": 5, "name": "R4"},
+                    {"type": "Resistor", "value": 6, "name": "R5"}
+                ]
+            },
+            {"type": "Resistor", "value": 200, "name": "R6"}
+        ]
+    }
+}

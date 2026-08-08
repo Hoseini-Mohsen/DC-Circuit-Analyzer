@@ -1,0 +1,56 @@
+{
+    "source": "CurrentSource(Current=12A)",
+    "equivalent_resistance": 302.0,
+    "circuit_analysis": {
+        "Connection_Type": "Series",
+        "Voltage": 3624.0,
+        "Current": 12,
+        "Power": 43488.0,
+        "components": [
+            {
+                "Name": "R1",
+                "Voltage": 1200,
+                "Current": 12,
+                "Power": 14400
+            },
+            {
+                "Connection_Type": "Parallel",
+                "Voltage": 24.0,
+                "Current": 12,
+                "Power": 288.0,
+                "components": [
+                    {
+                        "Name": "R2",
+                        "Voltage": 24.0,
+                        "Current": 1.2,
+                        "Power": 28.799999999999997
+                    },
+                    {
+                        "Name": "R3",
+                        "Voltage": 24.0,
+                        "Current": 2.0,
+                        "Power": 48.0
+                    },
+                    {
+                        "Name": "R4",
+                        "Voltage": 24.0,
+                        "Current": 4.8,
+                        "Power": 115.19999999999999
+                    },
+                    {
+                        "Name": "R5",
+                        "Voltage": 24.0,
+                        "Current": 4.0,
+                        "Power": 96.0
+                    }
+                ]
+            },
+            {
+                "Name": "R6",
+                "Voltage": 2400,
+                "Current": 12,
+                "Power": 28800
+            }
+        ]
+    }
+}
