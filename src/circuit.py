@@ -1,6 +1,13 @@
 from typing import Any
 
-from components import Connections, CurrentSource, Parallel, Resistor, Series, VoltageSource
+from src.components import (
+    Connections,
+    CurrentSource,
+    Parallel,
+    Resistor,
+    Series,
+    VoltageSource,
+)
 
 
 class Circuit:

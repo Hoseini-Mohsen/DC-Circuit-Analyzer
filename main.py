@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 
-from circuit import Circuit
+from src.circuit import Circuit
 
 
 def main() -> None:
